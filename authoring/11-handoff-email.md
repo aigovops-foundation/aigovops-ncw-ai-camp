@@ -14,7 +14,7 @@ I'm sending this Monday morning because the full NCW AI Expo 2026 package came t
 
 **What we've built:**
 
-1. **The live webapp** — the centerpiece of everything, with the full package organized and shareable: [ncwaigovopsfoundation.pplx.app](https://ncwaigovopsfoundation.pplx.app)
+1. **The live webapp** — the centerpiece of everything, with the full package organized and shareable: [aigovops-foundation.github.io/aigovops-ncw-ai-camp](https://aigovops-foundation.github.io/aigovops-ncw-ai-camp/)
 2. **4 hands-on breakout sessions** (Cool Tools, Cool Schools, The Rules, Build It in 60) — each with a full 60-minute run-of-show, facilitator notes, and printed one-pager for attendees
 3. **The centerpiece plenary** — "AI as Partner in Education," a 60-minute all-room session built around a live Deep Think + Model Council demo using a real Wenatchee classroom question, co-presented by Ken and me
 4. **35 mini-camps** — self-led 20-30 minute exercises across 5 scenarios and 7 audience voices, from 4th graders to city council members to orchard owners, each with its own voice and reading level

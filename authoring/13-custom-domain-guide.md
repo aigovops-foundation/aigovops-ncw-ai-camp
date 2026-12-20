@@ -1,5 +1,11 @@
 # Custom Domain Setup: `ncw.aigovops-foundation.com` → `ncwaigovopsfoundation.pplx.app`
 
+> **Superseded, 20 December 2026.** The site now lives on GitHub Pages at
+> <https://aigovops-foundation.github.io/aigovops-ncw-ai-camp/>, built from `docs/` in this repo. The Perplexity
+> copy at `ncwaigovopsfoundation.pplx.app` ends when that Perplexity account closes, so nothing below should be
+> set up. GitHub Pages takes a custom domain directly (repo Settings → Pages → Custom domain); no proxy is needed.
+> The guide is kept as a record of the June 2026 analysis.
+
 **Target subdomain:** `ncw.aigovops-foundation.com`  
 **Published Perplexity site:** `https://ncwaigovopsfoundation.pplx.app`  
 **Perplexity site_id:** `892c2655-8ba4-4502-9744-94b2595b23d0`  
